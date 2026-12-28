@@ -9,6 +9,8 @@ A focused, defensive reconnaissance tool for systems you are authorized to test.
 
 By design, targets are restricted to loopback addresses and RFC1918 private networks.
 
+The public Render deployment is a static project showcase only; the scanner runs locally and is not exposed as a network service.
+
 ## Run
 
 ```powershell
@@ -28,3 +30,7 @@ python -m unittest discover -s tests -v
 Run this project only in an isolated lab or against systems you own or are explicitly authorized to assess. It does not exploit vulnerabilities or perform intrusive enumeration.
 
 This is a local command-line utility, not a hosted scanner. Never expose a network-scanning service to the public internet. The repository includes automated tests through GitHub Actions; after publishing, check the Actions tab for test results.
+
+## Static showcase
+
+The `site/` directory contains the read-only project page. Render publishes it using the root `render.yaml`; the static site does not execute the scanner.
