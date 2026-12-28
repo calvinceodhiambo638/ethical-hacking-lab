@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: ethical-hacking-lab-showcase
+    runtime: static
+    buildCommand: echo "Publishing static project showcase"
+    staticPublishPath: ./site
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
