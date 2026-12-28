@@ -11,6 +11,8 @@ By design, targets are restricted to loopback addresses and RFC1918 private netw
 
 The public Render deployment is a static project showcase only; the scanner runs locally and is not exposed as a network service.
 
+Live showcase: https://ethical-hacking-lab-showcase.onrender.com
+
 ## Run
 
 ```powershell
